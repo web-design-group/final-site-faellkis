@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeakEasy English — Цены</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom, #f5e8d3, #f0d9b8);
+            color: #333;
+            line-height: 1.6;
+        }
+        .top-nav {
+            text-align: right;
+            padding: 10px 40px;
+            font-size: 14px;
+            background: rgba(255,255,255,0.8);
+        }
+        .top-nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #555;
+        }
+        .header {
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255,255,255,0.9);
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #d4a017;
+        }
+        .main-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .page-title {
+            text-align: center;
+            margin: 30px 0 10px;
+            font-size: 36px;
+            color: #d4a017;
+        }
+        .pricing-grid {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+        .price-card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px 25px;
+            width: 280px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .price-card h3 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: #d4a017;
+        }
+        .price {
+            font-size: 42px;
+            font-weight: bold;
+            color: #333;
+            margin: 15px 0;
+        }
+        .price span {
+            font-size: 18px;
+            font-weight: normal;
+        }
+        .duration {
+            color: #666;
+            margin-bottom: 25px;
+        }
+        .price-btn {
+            background: #d4a017;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 40px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .form-section {
+            background: white;
+            padding: 40px;
+            margin: 40px 0;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        .form-section h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        .form-group {
+            margin: 20px 0;
+        }
+        .form-group input {
+            width: 100%;
+            max-width: 400px;
+            padding: 12px 15px;
+            border: 1px solid #ccc;
+            border-radius: 30px;
+            font-size: 16px;
+        }
+        .start-btn {
+            background: #d4a017;
+            color: white;
+            border: none;
+            padding: 12px 35px;
+            font-size: 18px;
+            border-radius: 40px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 14px;
+            color: #666;
+        }
+        footer a {
+            color: #666;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        @media (max-width: 700px) {
+            .top-nav, .header { padding: 10px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="top-nav">
+    <a href="index.html">Главная страница</a>
+    <a href="index.html">О школе</a>
+    <a href="courses.html">Курсы</a>
+    <a href="pricing.html">Цены</a>
+    <a href="contacts.html">Контакты</a>
+</div>
+
+<div class="header">
+    <div class="logo">SpeakEasy English</div>
+</div>
+
+<div class="main-content">
+    <h1 class="page-title">💰 Стоимость курсов английского языка</h1>
+    <p style="text-align: center; font-size: 18px;">Выберите удобный формат занятий</p>
+
+    <div class="pricing-grid">
+        <!-- Small group -->
+        <div class="price-card" style="background-image: url('08c0d9df4e7cac912868a9083d415ae9.jpg');">
+            <h3>Small group</h3>
+            <div class="price">1 200 ₽ <span>/ занятие</span></div>
+            <div class="duration">90 минут</div>
+            <button class="price-btn">Записаться</button>
+        </div>
+        <!-- Individual -->
+        <div class="price-card" style="background-image: url('08c0d9df4e7cac912868a9083d415ae9.jpg');">
+            <h3>Individual</h3>
+            <div class="price">2 500 ₽ <span>/ занятие</span></div>
+            <div class="duration">60 минут</div>
+            <button class="price-btn">Записаться</button>
+        </div>
+        <!-- Speaking club -->
+        <div class="price-card" style="background-image: url('38ec6edd46cba1f03e1b956789be8448.jpg');">
+            <h3> Speaking club</h3>
+            <div class="price">2 000 ₽ <span>/ занятие</span></div>
+            <div class="duration">90 минут</div>
+            <button class="price-btn">Записаться</button>
+        </div>
+    </div>
+
+    
+    <div class="form-section">
+        <h2>✨ Готовы заговорить свободно?</h2>
+        <p>Запишитесь на бесплатный пробный урок и почувствуйте атмосферу нашего клуба.</p>
+        <div class="form-group">
+            <input type="text" placeholder="Имя">
+        </div>
+        <div class="form-group">
+            <input type="tel" placeholder="Телефон">
+        </div>
+        <div class="form-group">
+            <input type="email" placeholder="Почта">
+        </div>
+        <button class="start-btn">ЗАПИСАТЬСЯ</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 SpeakEasy English</p>
+    <p>
+        <a href="#">Оферта</a>
+        <a href="#">Лицензия</a>
+        <a href="#">Политика конфиденциальности</a>
+    </p>
+</footer>
+
+</body>
+</html>

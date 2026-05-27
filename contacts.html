@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeakEasy English — Контакты</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom, #f5e8d3, #f0d9b8);
+            color: #333;
+            line-height: 1.6;
+        }
+        .top-nav {
+            text-align: right;
+            padding: 10px 40px;
+            font-size: 14px;
+            background: rgba(255,255,255,0.8);
+        }
+        .top-nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #555;
+        }
+        .header {
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255,255,255,0.9);
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #d4a017;
+        }
+        .main-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .page-title {
+            text-align: center;
+            margin: 30px 0 20px;
+            font-size: 36px;
+            color: #d4a017;
+        }
+        .contacts-grid {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+        .contact-block {
+            flex: 1;
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+        .contact-block h3 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #d4a017;
+        }
+        .contact-block p {
+            margin: 12px 0;
+        }
+        .map-placeholder {
+            background: #e0d5c0;
+            height: 250px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #7a6a4a;
+            margin: 30px 0;
+        }
+        .form-section {
+            background: white;
+            padding: 40px;
+            margin: 40px 0;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        .form-section h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        .form-group {
+            margin: 20px 0;
+        }
+        .form-group input {
+            width: 100%;
+            max-width: 400px;
+            padding: 12px 15px;
+            border: 1px solid #ccc;
+            border-radius: 30px;
+            font-size: 16px;
+        }
+        .start-btn {
+            background: #d4a017;
+            color: white;
+            border: none;
+            padding: 12px 35px;
+            font-size: 18px;
+            border-radius: 40px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 14px;
+            color: #666;
+        }
+        footer a {
+            color: #666;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        @media (max-width: 700px) {
+            .top-nav, .header { padding: 10px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="top-nav">
+    <a href="index.html">Главная страница</a>
+    <a href="index.html">О школе</a>
+    <a href="courses.html">Курсы</a>
+    <a href="pricing.html">Цены</a>
+    <a href="contacts.html">Контакты</a>
+</div>
+
+<div class="header">
+    <div class="logo">SpeakEasy English</div>
+</div>
+
+<div class="main-content">
+    <h1 class="page-title">📞 Контакты</h1>
+
+    <div class="contacts-grid">
+        <div class="contact-block">
+            <h3>📞 Звоните нам</h3>
+            <p><strong>Телефон:</strong> 7 (195) 123 15 67</p>
+            <p><strong>WhatsApp / Телефакс:</strong> 7 (977) 56 43 21</p>
+            <p><strong>График работы:</strong> Пн–Пт 9:00–21:00, Сб–Вс 10:00–18:00</p>
+            <p>Позвоните для бесплатной консультации, чтобы подобрать курс или перенести занятие.</p>
+        </div>
+        <div class="contact-block">
+            <h3>✉️ Пишите нам</h3>
+            <p><strong>E-mail:</strong> hello@SpeakEasyEnglish.ru</p>
+            <p><strong>Instagram:</strong> @SpeakEasyEnglish</p>
+            <p><strong>Telegram канал:</strong> Line: @SpeakEasyEnglish</p>
+            <p>Напишите нам, если остались вопросы, хотите прислать отзыв или договориться о сотрудничестве.</p>
+        </div>
+    </div>
+
+    </div>
+
+    <!-- ФОРМА ЗАПИСИ (как на ваших фото) -->
+    <div class="form-section">
+        <h2>✨ Готовы заговорить свободно?</h2>
+        <p>Запишитесь на бесплатный пробный урок и почувствуйте атмосферу нашего клуба.</p>
+        <div class="form-group">
+            <input type="text" placeholder="Имя">
+        </div>
+        <div class="form-group">
+            <input type="tel" placeholder="Телефон">
+        </div>
+        <div class="form-group">
+            <input type="email" placeholder="Почта">
+        </div>
+        <button class="start-btn">ЗАПИСАТЬСЯ</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 SpeakEasy English</p>
+    <p>
+        <a href="#">Оферта</a>
+        <a href="#">Лицензия</a>
+        <a href="#">Политика конфиденциальности</a>
+    </p>
+</footer>
+
+</body>
+</html>
